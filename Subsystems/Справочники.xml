@@ -14,7 +14,10 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Справочники</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Номенклатура</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ИсточникиИнформации</xr:Item>
@@ -30,6 +33,8 @@
 			<Subsystem>СпрПерсонал</Subsystem>
 			<Subsystem>СпрПродажи</Subsystem>
 			<Subsystem>СпрПокупки</Subsystem>
+			<Subsystem>СпрНастройки</Subsystem>
+			<Subsystem>СпрДеньги</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

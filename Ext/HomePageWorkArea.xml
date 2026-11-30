@@ -7,6 +7,29 @@
 			<Height>10</Height>
 			<Visibility>
 				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">false</xr:Value>
+				<xr:Value name="Role.ПраваЗакупщика">false</xr:Value>
+				<xr:Value name="Role.Руководитель">false</xr:Value>
+			</Visibility>
+		</Item>
+		<Item>
+			<Form>DataProcessor.МониторРуководителя.Form.Форма</Form>
+			<Height>10</Height>
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">false</xr:Value>
+				<xr:Value name="Role.ПолныеПраваБезПользователей">false</xr:Value>
+				<xr:Value name="Role.ПраваЗакупщика">false</xr:Value>
+			</Visibility>
+		</Item>
+		<Item>
+			<Form>DataProcessor.ПланированиеЗагрузкиСотрудников.Form.Форма</Form>
+			<Height>10</Height>
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ПолныеПраваБезПользователей">false</xr:Value>
+				<xr:Value name="Role.ПраваЗакупщика">false</xr:Value>
+				<xr:Value name="Role.Руководитель">false</xr:Value>
 			</Visibility>
 		</Item>
 	</Column>

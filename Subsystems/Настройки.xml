@@ -14,11 +14,15 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Настройки</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Пользователи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ИспользоватьСклады</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">624f2187-8e11-4cac-9f75-ff6d3eb16e49</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.НачалоРабочегоДня</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОкончаниеРабочегоДня</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

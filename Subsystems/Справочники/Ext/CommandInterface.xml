@@ -142,9 +142,17 @@
 			<CommandGroup>CommandGroup.ГруппаПерсонал</CommandGroup>
 		</Command>
 	</CommandsOrder>
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрПерсонал</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрПродажи</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрПокупки</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрДеньги</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрНастройки</Subsystem>
+	</SubsystemsOrder>
 	<GroupsOrder>
 		<Group>NavigationPanelOrdinary</Group>
 		<Group>CommandGroup.ГруппаПродажи</Group>
+		<Group>CommandGroup.ГруппаНастройки</Group>
 		<Group>CommandGroup.ГруппаПерсонал</Group>
 	</GroupsOrder>
 </CommandInterface>

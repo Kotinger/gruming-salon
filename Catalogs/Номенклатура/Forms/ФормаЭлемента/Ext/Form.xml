@@ -3,6 +3,9 @@
 	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<InputField name="Код" id="1">
 			<DataPath>Объект.Code</DataPath>
@@ -17,6 +20,9 @@
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="ТипНоменклатурыКонтекстноеМеню" id="11"/>
 			<ExtendedTooltip name="ТипНоменклатурыРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="OnChange">ТипНоменклатурыПриИзменении</Event>
+			</Events>
 		</InputField>
 		<InputField name="Наименование" id="4">
 			<DataPath>Объект.Description</DataPath>
@@ -37,6 +43,18 @@
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="СтатьяЗатратКонтекстноеМеню" id="14"/>
 			<ExtendedTooltip name="СтатьяЗатратРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ДлительностьУслуги" id="16">
+			<DataPath>Объект.ДлительностьУслуги</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Длительность услуги, в минутах</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДлительностьУслугиКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДлительностьУслугиРасширеннаяПодсказка" id="18"/>
 		</InputField>
 	</ChildItems>
 	<Attributes>

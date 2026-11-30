@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor>Хайров Александр</Vendor>
-			<Version>4.0.0.1</Version>
+			<Version>5.0.0.1</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -232,7 +232,7 @@
 			<AllowedIncomingShareRequestTypes/>
 			<MainClientApplicationWindowMode>Normal</MainClientApplicationWindowMode>
 			<DefaultInterface/>
-			<DefaultStyle/>
+			<DefaultStyle>Style.ГрумингСалонСпринт5</DefaultStyle>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -256,9 +256,21 @@
 			<Subsystem>Продажи</Subsystem>
 			<Subsystem>Настройки</Subsystem>
 			<Subsystem>Деньги</Subsystem>
+			<Style>ГрумингСалонСпринт5</Style>
+			<CommonPicture>Продажи</CommonPicture>
+			<CommonPicture>Главное</CommonPicture>
+			<CommonPicture>Справочники</CommonPicture>
+			<CommonPicture>Покупки</CommonPicture>
+			<CommonPicture>Персонал</CommonPicture>
+			<CommonPicture>БухгалтерскийУчёт</CommonPicture>
+			<CommonPicture>Деньги</CommonPicture>
+			<CommonPicture>БизнесПроцессы</CommonPicture>
+			<CommonPicture>Настройки</CommonPicture>
 			<SessionParameter>ТекущийПользователь</SessionParameter>
-			<Role>ПолныеПрава</Role>
+			<Role>Администратор</Role>
 			<Role>ПолныеПраваБезПользователей</Role>
+			<Role>ПраваЗакупщика</Role>
+			<Role>Руководитель</Role>
 			<CommonModule>РаботаСЦенами</CommonModule>
 			<CommonModule>РаботаСТабличнымиЧастямиКлиент</CommonModule>
 			<FunctionalOption>ИспользоватьСклады</FunctionalOption>
@@ -269,6 +281,8 @@
 			<CommandGroup>ГруппаПерсонал</CommandGroup>
 			<CommandGroup>ГруппаПокупки</CommandGroup>
 			<Constant>ИспользоватьСклады</Constant>
+			<Constant>НачалоРабочегоДня</Constant>
+			<Constant>ОкончаниеРабочегоДня</Constant>
 			<Catalog>Организации</Catalog>
 			<Catalog>Склады</Catalog>
 			<Catalog>ПородыПитомцев</Catalog>
@@ -300,6 +314,10 @@
 			<Enum>ВидыОперацийРасходаДенег</Enum>
 			<Report>ТоварыНаСкладах</Report>
 			<Report>ФинансовыйРезультат</Report>
+			<Report>ДвижениюНаличныхДенег</Report>
+			<Report>ОтчётПоБезналичнойОплате</Report>
+			<DataProcessor>МониторРуководителя</DataProcessor>
+			<DataProcessor>ПланированиеЗагрузкиСотрудников</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>

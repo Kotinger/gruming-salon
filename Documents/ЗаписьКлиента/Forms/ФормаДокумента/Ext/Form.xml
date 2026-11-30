@@ -5,27 +5,28 @@
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
-		<UsualGroup name="ГруппаШапка" id="44">
+		<UsualGroup name="ГруппаНомерИДата" id="44">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Группа шапка</v8:content>
+					<v8:content>Группа номер и дата</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Группа шапка</v8:content>
+					<v8:content>Группа номер и дата</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Group>AlwaysHorizontal</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="45"/>
+			<ExtendedTooltip name="ГруппаНомерИДатаРасширеннаяПодсказка" id="45"/>
 			<ChildItems>
 				<InputField name="Номер" id="1">
 					<DataPath>Объект.Number</DataPath>
@@ -43,110 +44,124 @@
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
-		<UsualGroup name="ГруппаШапка2" id="46">
+		<UsualGroup name="ГруппаСотрудникИДолжность" id="65">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Группа шапка2</v8:content>
+					<v8:content>Группа сотрудник и должность</v8:content>
 				</v8:item>
 			</Title>
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Группа шапка2</v8:content>
+					<v8:content>Группа номер и дата</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Group>AlwaysHorizontal</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаШапка2РасширеннаяПодсказка" id="47"/>
+			<ExtendedTooltip name="ГруппаСотрудникИДолжностьРасширеннаяПодсказка" id="66"/>
 			<ChildItems>
-				<UsualGroup name="ГруппаЛево" id="58">
+				<InputField name="Сотрудник" id="10">
+					<DataPath>Объект.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СотрудникКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">СотрудникПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelField name="Должность" id="52">
+					<DataPath>Должность</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДолжностьКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="54"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКлиентИНомер" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа клиент и номер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер и дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКлиентИНомерРасширеннаяПодсказка" id="68"/>
+			<ChildItems>
+				<InputField name="Клиент" id="7">
+					<DataPath>Объект.Клиент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КлиентКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
+					<Events>
+						<Event name="OnChange">КлиентПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelField name="НомерТелефона" id="55">
+					<DataPath>НомерТелефона</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Группа лево</v8:content>
+							<v8:content>№ телефона</v8:content>
 						</v8:item>
 					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа лево</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Group>Vertical</Group>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="59"/>
-					<ChildItems>
-						<InputField name="Сотрудник" id="10">
-							<DataPath>Объект.Сотрудник</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="СотрудникКонтекстноеМеню" id="11"/>
-							<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="12"/>
-							<Events>
-								<Event name="OnChange">СотрудникПриИзменении</Event>
-							</Events>
-						</InputField>
-						<InputField name="Клиент" id="7">
-							<DataPath>Объект.Клиент</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="КлиентКонтекстноеМеню" id="8"/>
-							<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
-							<Events>
-								<Event name="OnChange">КлиентПриИзменении</Event>
-							</Events>
-						</InputField>
-						<InputField name="ДатаЗаписи" id="13">
-							<DataPath>Объект.ДатаЗаписи</DataPath>
-							<EditMode>EnterOnInput</EditMode>
-							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-							<ContextMenu name="ДатаЗаписиКонтекстноеМеню" id="14"/>
-							<ExtendedTooltip name="ДатаЗаписиРасширеннаяПодсказка" id="15"/>
-						</InputField>
-					</ChildItems>
-				</UsualGroup>
-				<UsualGroup name="ГруппаПраво" id="60">
+					<GroupVerticalAlign>Center</GroupVerticalAlign>
+					<MaxWidth>3</MaxWidth>
+					<ContextMenu name="НомерТелефонаКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="НомерТелефонаРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДатаНачалаИДатаОкончания" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дата начала и дата окончания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер и дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДатаНачалаИДатаОкончанияРасширеннаяПодсказка" id="70"/>
+			<ChildItems>
+				<InputField name="ДатаЗаписи" id="13">
+					<DataPath>Объект.ДатаЗаписи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаЗаписиКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДатаЗаписиРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ДатаОкончанияЗаписи" id="62">
+					<DataPath>Объект.ДатаОкончанияЗаписи</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Группа право</v8:content>
+							<v8:content>Окончание записи</v8:content>
 						</v8:item>
 					</Title>
-					<ToolTip>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Группа право</v8:content>
-						</v8:item>
-					</ToolTip>
-					<Height>4</Height>
-					<Group>Vertical</Group>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПравоРасширеннаяПодсказка" id="61"/>
-					<ChildItems>
-						<LabelField name="Должность" id="52">
-							<DataPath>Должность</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="ДолжностьКонтекстноеМеню" id="53"/>
-							<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="54"/>
-						</LabelField>
-						<LabelField name="НомерТелефона" id="55">
-							<DataPath>НомерТелефона</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>№ телефона</v8:content>
-								</v8:item>
-							</Title>
-							<GroupVerticalAlign>Center</GroupVerticalAlign>
-							<MaxWidth>3</MaxWidth>
-							<ContextMenu name="НомерТелефонаКонтекстноеМеню" id="56"/>
-							<ExtendedTooltip name="НомерТелефонаРасширеннаяПодсказка" id="57"/>
-						</LabelField>
-					</ChildItems>
-				</UsualGroup>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаОкончанияЗаписиКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ДатаОкончанияЗаписиРасширеннаяПодсказка" id="64"/>
+				</InputField>
 			</ChildItems>
 		</UsualGroup>
 		<Table name="Услуги" id="22">

@@ -14,13 +14,19 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Деньги</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.БезналичнаяОплата</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Кассы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Банки</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЭквайринговыеТерминалы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДенежныеСредства</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ДвижениюНаличныхДенег</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОтчётПоБезналичнойОплате</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">b41c3418-4f0a-4db6-8437-14d65e3dcd1f</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects>

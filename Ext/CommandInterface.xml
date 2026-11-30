@@ -4,7 +4,7 @@
 		<Subsystem name="32ad0f4b-ef79-4a18-8f9e-87435c92d08d">
 			<Visibility>
 				<xr:Common>true</xr:Common>
-				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.Администратор">true</xr:Value>
 				<xr:Value name="Role.ПолныеПраваБезПользователей">true</xr:Value>
 			</Visibility>
 		</Subsystem>
