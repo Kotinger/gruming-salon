@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor>Хайров Александр</Vendor>
-			<Version>5.0.0.2</Version>
+			<Version>6.0.0.1</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -255,6 +255,7 @@
 			<Subsystem>Персонал</Subsystem>
 			<Subsystem>Продажи</Subsystem>
 			<Subsystem>Настройки</Subsystem>
+			<Subsystem>БухгалтерскийУчет</Subsystem>
 			<Subsystem>Деньги</Subsystem>
 			<Style>ГрумингСалонСпринт5</Style>
 			<CommonPicture>Продажи</CommonPicture>
@@ -273,13 +274,18 @@
 			<Role>Руководитель</Role>
 			<CommonModule>РаботаСЦенами</CommonModule>
 			<CommonModule>РаботаСТабличнымиЧастямиКлиент</CommonModule>
+			<CommonModule>БухгалтерскийУчет</CommonModule>
 			<FunctionalOption>ИспользоватьСклады</FunctionalOption>
 			<DefinedType>ФинансовыеДанные</DefinedType>
-			<CommandGroup>ГруппаПродажи</CommandGroup>
 			<CommandGroup>ГруппаСправочники</CommandGroup>
+			<CommandGroup>ГруппаБухгалтерскийУчет</CommandGroup>
+			<CommandGroup>ГруппаДеньги</CommandGroup>
+			<CommandGroup>ГруппаКасса</CommandGroup>
+			<CommandGroup>ГруппаБанк</CommandGroup>
+			<CommandGroup>ГруппаПокупки</CommandGroup>
+			<CommandGroup>ГруппаПродажи</CommandGroup>
 			<CommandGroup>ГруппаНастройки</CommandGroup>
 			<CommandGroup>ГруппаПерсонал</CommandGroup>
-			<CommandGroup>ГруппаПокупки</CommandGroup>
 			<Constant>ИспользоватьСклады</Constant>
 			<Constant>НачалоРабочегоДня</Constant>
 			<Constant>ОкончаниеРабочегоДня</Constant>
@@ -297,12 +303,15 @@
 			<Catalog>Кассы</Catalog>
 			<Catalog>Банки</Catalog>
 			<Catalog>ЭквайринговыеТерминалы</Catalog>
+			<Catalog>БанковскиеСчета</Catalog>
 			<Document>ЗаписьКлиента</Document>
 			<Document>РеализацияТоваровИУслуг</Document>
 			<Document>ПоступлениеТоваровИМатериалов</Document>
 			<Document>ПоступлениеУслуг</Document>
 			<Document>ПоступлениеДенежныхСредств</Document>
 			<Document>РасходДенежныхСредств</Document>
+			<DocumentJournal>ДокументыПоКассе</DocumentJournal>
+			<DocumentJournal>ЖурналХозяйственныхОпераций</DocumentJournal>
 			<Enum>ПолФизическогоЛица</Enum>
 			<Enum>ТипыОрганизаций</Enum>
 			<Enum>ТипыКонтрагентов</Enum>
@@ -316,6 +325,9 @@
 			<Report>ФинансовыйРезультат</Report>
 			<Report>ДвижениеНаличныхДенег</Report>
 			<Report>ОтчётПоБезналичнойОплате</Report>
+			<Report>ОтчетПоКонтролюОстатковДенежныхСредств</Report>
+			<Report>ОборотноСальдоваяВедомость</Report>
+			<Report>ОборотноСальдоваяВедомостьПоСчету</Report>
 			<DataProcessor>МониторРуководителя</DataProcessor>
 			<DataProcessor>ПланированиеЗагрузкиСотрудников</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
@@ -325,6 +337,9 @@
 			<AccumulationRegister>УчетЗатрат</AccumulationRegister>
 			<AccumulationRegister>ДенежныеСредства</AccumulationRegister>
 			<AccumulationRegister>БезналичнаяОплата</AccumulationRegister>
+			<ChartOfCharacteristicTypes>ВидыСубконтоХозрасчетные</ChartOfCharacteristicTypes>
+			<ChartOfAccounts>Хозрасчетный</ChartOfAccounts>
+			<AccountingRegister>Хозрасчетный</AccountingRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

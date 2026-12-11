@@ -32,9 +32,9 @@
 		<ChildObjects>
 			<Subsystem>СпрПерсонал</Subsystem>
 			<Subsystem>СпрПродажи</Subsystem>
+			<Subsystem>СпрДеньги</Subsystem>
 			<Subsystem>СпрПокупки</Subsystem>
 			<Subsystem>СпрНастройки</Subsystem>
-			<Subsystem>СпрДеньги</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>

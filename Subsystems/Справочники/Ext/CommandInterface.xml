@@ -145,8 +145,8 @@
 	<SubsystemsOrder>
 		<Subsystem>Subsystem.Справочники.Subsystem.СпрПерсонал</Subsystem>
 		<Subsystem>Subsystem.Справочники.Subsystem.СпрПродажи</Subsystem>
-		<Subsystem>Subsystem.Справочники.Subsystem.СпрПокупки</Subsystem>
 		<Subsystem>Subsystem.Справочники.Subsystem.СпрДеньги</Subsystem>
+		<Subsystem>Subsystem.Справочники.Subsystem.СпрПокупки</Subsystem>
 		<Subsystem>Subsystem.Справочники.Subsystem.СпрНастройки</Subsystem>
 	</SubsystemsOrder>
 	<GroupsOrder>

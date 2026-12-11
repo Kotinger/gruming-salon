@@ -3,7 +3,7 @@
 	<CommandsVisibility>
 		<Command name="Catalog.Склады.StandardCommand.OpenList">
 			<Visibility>
-				<xr:Common>true</xr:Common>
+				<xr:Common>false</xr:Common>
 				<xr:Value name="Role.ПраваЗакупщика">false</xr:Value>
 			</Visibility>
 		</Command>

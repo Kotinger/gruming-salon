@@ -1,51 +1,91 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<CommandsVisibility>
-		<Command name="Catalog.Кассы.StandardCommand.OpenList">
-			<Visibility>
-				<xr:Common>true</xr:Common>
-			</Visibility>
-		</Command>
 		<Command name="Catalog.Банки.StandardCommand.OpenList">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
+		<Command name="Catalog.БанковскиеСчета.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Кассы.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
 		<Command name="Catalog.ЭквайринговыеТерминалы.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоКассе.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Document.ПоступлениеДенежныхСредств.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Document.РасходДенежныхСредств.StandardCommand.OpenList">
 			<Visibility>
 				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
 	</CommandsVisibility>
 	<CommandsPlacement>
-		<Command name="Catalog.Кассы.StandardCommand.OpenList">
+		<Command name="Catalog.Банки.StandardCommand.OpenList">
 			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
-		<Command name="Catalog.Банки.StandardCommand.OpenList">
+		<Command name="Catalog.БанковскиеСчета.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.Кассы.StandardCommand.OpenList">
 			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
 		<Command name="Catalog.ЭквайринговыеТерминалы.StandardCommand.OpenList">
 			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DocumentJournal.ДокументыПоКассе.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаДеньги</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Document.ПоступлениеДенежныхСредств.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаКасса</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Document.РасходДенежныхСредств.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаКасса</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
 	</CommandsPlacement>
 	<CommandsOrder>
-		<Command name="Catalog.Кассы.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
+		<Command name="Document.ПоступлениеДенежныхСредств.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаКасса</CommandGroup>
 		</Command>
-		<Command name="Catalog.Банки.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
+		<Command name="Document.РасходДенежныхСредств.StandardCommand.OpenList">
+			<CommandGroup>CommandGroup.ГруппаКасса</CommandGroup>
 		</Command>
-		<Command name="Catalog.ЭквайринговыеТерминалы.StandardCommand.OpenList">
-			<CommandGroup>CommandGroup.ГруппаСправочники</CommandGroup>
+		<Command name="Report.ДвижениеНаличныхДенег.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ОтчётПоБезналичнойОплате.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ОтчетПоКонтролюОстатковДенежныхСредств.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
 		</Command>
 	</CommandsOrder>
-	<SubsystemsOrder>
-		<Subsystem>Subsystem.Деньги.Subsystem.Касса</Subsystem>
-	</SubsystemsOrder>
 	<GroupsOrder>
-		<Group>CommandGroup.ГруппаСправочники</Group>
+		<Group>CommandGroup.ГруппаКасса</Group>
+		<Group>ActionsPanelReports</Group>
 	</GroupsOrder>
 </CommandInterface>
