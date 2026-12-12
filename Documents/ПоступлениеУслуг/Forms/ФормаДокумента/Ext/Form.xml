@@ -145,6 +145,9 @@
 				<ContextMenu name="УслугиУправлениеПоискомКонтекстноеМеню" id="39"/>
 				<ExtendedTooltip name="УслугиУправлениеПоискомРасширеннаяПодсказка" id="40"/>
 			</SearchControlAddition>
+			<Events>
+				<Event name="AfterDeleteRow">УслугиПослеУдаления</Event>
+			</Events>
 			<ChildItems>
 				<LabelField name="УслугиНомерСтроки" id="41">
 					<DataPath>Объект.Услуги.LineNumber</DataPath>
