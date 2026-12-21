@@ -65,8 +65,8 @@
 			<Metadata name="Catalog.ГрафикиРаботыСотрудников.TabularSection.СписокДней.Attribute.День" id="be48a0c9-d072-4e2a-8bb7-9bef8b1070a9"/>
 			<Metadata name="Catalog.ГрафикиРаботыСотрудников.Attribute.ШагДней" id="dd8a1806-fb5f-4f66-a621-7855b68731d9"/>
 		</Metadata>
-		<Metadata name="Catalog.ГрафикиРаботыСотрудников.Form.ФормаЭлемента" id="87a5679c-4111-4cdc-b2c6-9947c3caeb70" configVersion="5c69bc4880cc85429c0d68043e8a7f6a00000000"/>
-		<Metadata name="Catalog.ГрафикиРаботыСотрудников.Form.ФормаЭлемента.Form" id="87a5679c-4111-4cdc-b2c6-9947c3caeb70.0" configVersion="b5781dd477a5814da75a6f900bbe60ee00000000"/>
+		<Metadata name="Catalog.ГрафикиРаботыСотрудников.Form.ФормаЭлемента" id="87a5679c-4111-4cdc-b2c6-9947c3caeb70" configVersion="414de2b3bb400a4e93ed1fb030bb3d9200000000"/>
+		<Metadata name="Catalog.ГрафикиРаботыСотрудников.Form.ФормаЭлемента.Form" id="87a5679c-4111-4cdc-b2c6-9947c3caeb70.0" configVersion="ff7fd8c953ec914a9e8abde27ee1e7e800000000"/>
 		<Metadata name="Catalog.ДоговорыКонтрагентов" id="80cf9f17-eadf-4ac5-9b75-1a3bfe669129" configVersion="13057d02f5dc4e40938179149dc0912900000000">
 			<Metadata name="Catalog.ДоговорыКонтрагентов.Attribute.ДатаЗаключенияДоговора" id="49ad329b-e7a9-4cbc-b977-8bf03f13b501"/>
 			<Metadata name="Catalog.ДоговорыКонтрагентов.Attribute.ВнешнийНомерДоговора" id="4bb1adf1-95c5-4fa6-a1dd-3035a89087e0"/>
@@ -213,7 +213,7 @@
 		<Metadata name="CommonPicture.Продажи.Picture" id="0d931251-a20b-4b02-a8f5-cbb09c1cbe78.0" configVersion="6b979054abff494eb17b8afda496b9ed00000000"/>
 		<Metadata name="CommonPicture.Справочники" id="3eab1eab-960a-4c54-9f48-7cf512976b7f" configVersion="8bf1b5c00876e14299c28f72aa17226400000000"/>
 		<Metadata name="CommonPicture.Справочники.Picture" id="3eab1eab-960a-4c54-9f48-7cf512976b7f.0" configVersion="ffe2ebc34496a848b6b6b15a915418d700000000"/>
-		<Metadata name="Configuration.ГрумингСалон" id="8b1cd908-3075-4da2-8111-3dffb1e511ad" configVersion="48667e671b388f439962663c1df5ccdd00000000"/>
+		<Metadata name="Configuration.ГрумингСалон" id="8b1cd908-3075-4da2-8111-3dffb1e511ad" configVersion="464f7868aea9e244a555e563a50d0e8c00000000"/>
 		<Metadata name="Configuration.ГрумингСалон.ClientApplicationInterface" id="96143fd8-7c73-4db9-892c-1e1c8901139c.b" configVersion="fca10e55e1e6204da29cf814408f8f9200000000"/>
 		<Metadata name="Configuration.ГрумингСалон.CommandInterface" id="96143fd8-7c73-4db9-892c-1e1c8901139c.a" configVersion="9da9fb08f6d17a4c844b96bcbda5097900000000"/>
 		<Metadata name="Configuration.ГрумингСалон.HomePageWorkArea" id="96143fd8-7c73-4db9-892c-1e1c8901139c.8" configVersion="138cb4b270fcb54b9e96c5540c0f743200000000"/>
@@ -267,8 +267,8 @@
 			<Metadata name="Document.НачислениеЗарплаты.TabularSection.Начисления.Attribute.ПоказательРасчета" id="84ae2566-e74a-443a-a2f3-e0f54dc68120"/>
 			<Metadata name="Document.НачислениеЗарплаты.TabularSection.Начисления.Attribute.ДатаОкончания" id="faf1c754-1961-4a60-acf9-3188d6d02b89"/>
 		</Metadata>
-		<Metadata name="Document.НачислениеЗарплаты.Form.ФормаДокумента" id="03a1564c-1d82-4ec8-9551-321679cd71c1" configVersion="d2bcbe698ff6594fb2fb861a2a74373b00000000"/>
-		<Metadata name="Document.НачислениеЗарплаты.Form.ФормаДокумента.Form" id="03a1564c-1d82-4ec8-9551-321679cd71c1.0" configVersion="b9d5fbef70a30e4eb8ad17f937e883c400000000"/>
+		<Metadata name="Document.НачислениеЗарплаты.Form.ФормаДокумента" id="03a1564c-1d82-4ec8-9551-321679cd71c1" configVersion="982baa1bcd7aa847925dd28d9120995400000000"/>
+		<Metadata name="Document.НачислениеЗарплаты.Form.ФормаДокумента.Form" id="03a1564c-1d82-4ec8-9551-321679cd71c1.0" configVersion="3ae2a95496048e4bb930a0ed0e024b4c00000000"/>
 		<Metadata name="Document.НачислениеЗарплаты.ObjectModule" id="653ff17e-2b79-4038-a355-5cd6f70e0274.0" configVersion="0d6d092a1efd374787774b0c20b08f6700000000"/>
 		<Metadata name="Document.ПоступлениеДенежныхСредств" id="c330e912-9b8d-4fce-ad42-16da0bf7b2d2" configVersion="58ccbd40e0e3d04eae043aa2bb92207a00000000">
 			<Metadata name="Document.ПоступлениеДенежныхСредств.Attribute.ДокументОснование" id="02c2dffa-369b-4273-8391-a579152c8977"/>
