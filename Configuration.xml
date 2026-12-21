@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor>Хайров Александр</Vendor>
-			<Version>6.0.0.2</Version>
+			<Version>7.0.0.1</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -277,6 +277,7 @@
 			<CommonModule>БухгалтерскийУчет</CommonModule>
 			<FunctionalOption>ИспользоватьСклады</FunctionalOption>
 			<DefinedType>ФинансовыеДанные</DefinedType>
+			<CommandGroup>ГруппаЗарплата</CommandGroup>
 			<CommandGroup>ГруппаСправочники</CommandGroup>
 			<CommandGroup>ГруппаБухгалтерскийУчет</CommandGroup>
 			<CommandGroup>ГруппаДеньги</CommandGroup>
@@ -304,12 +305,16 @@
 			<Catalog>Банки</Catalog>
 			<Catalog>ЭквайринговыеТерминалы</Catalog>
 			<Catalog>БанковскиеСчета</Catalog>
+			<Catalog>ГрафикиРаботыСотрудников</Catalog>
 			<Document>ЗаписьКлиента</Document>
 			<Document>РеализацияТоваровИУслуг</Document>
 			<Document>ПоступлениеТоваровИМатериалов</Document>
 			<Document>ПоступлениеУслуг</Document>
 			<Document>ПоступлениеДенежныхСредств</Document>
 			<Document>РасходДенежныхСредств</Document>
+			<Document>НачислениеЗарплаты</Document>
+			<Document>БольничныйЛист</Document>
+			<Document>Премия</Document>
 			<DocumentJournal>ДокументыПоКассе</DocumentJournal>
 			<DocumentJournal>ЖурналХозяйственныхОпераций</DocumentJournal>
 			<Enum>ПолФизическогоЛица</Enum>
@@ -328,9 +333,12 @@
 			<Report>ОтчетПоКонтролюОстатковДенежныхСредств</Report>
 			<Report>ОборотноСальдоваяВедомость</Report>
 			<Report>ОборотноСальдоваяВедомостьПоСчету</Report>
+			<Report>ОтчетПоНачислениюЗарплаты</Report>
 			<DataProcessor>МониторРуководителя</DataProcessor>
 			<DataProcessor>ПланированиеЗагрузкиСотрудников</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
+			<InformationRegister>ГрафикиРаботыПредприятия</InformationRegister>
+			<InformationRegister>КадроваяИсторияСотрудников</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
 			<AccumulationRegister>ЗаказыКлиентов</AccumulationRegister>
@@ -340,6 +348,8 @@
 			<ChartOfCharacteristicTypes>ВидыСубконтоХозрасчетные</ChartOfCharacteristicTypes>
 			<ChartOfAccounts>Хозрасчетный</ChartOfAccounts>
 			<AccountingRegister>Хозрасчетный</AccountingRegister>
+			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>
+			<CalculationRegister>Начисления</CalculationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
